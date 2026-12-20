@@ -39,11 +39,15 @@ In representation learning fields such as multi-view clustering, researchers ten
 |Caltech101-all|9144|5|102|[Caltech101-all](#Caltech101-all)|
 |NUSWIDEOBJ|30000|5|31|[NUSWIDEOBJ](#NUSWIDEOBJ)|
 |YoutubeFace_sel|101499|5|31|[YoutubeFace_sel](#YoutubeFace_sel)|
+|NUS-WIDE|2000|5|31|[NUS-WIDE](#NUS-WIDE)|
+|Caltech5V|1400|5|7|[Caltech5V](#Caltech5V)|
+|Reuters|1200|5|6|[Reuters](#Reuters)|
+|DHA|483|2|23|[DHA](#DHA)|
 </div>
 
 <img src="./img/megaphone.png" alt="icon" width="20" /> <b> Update Datasets (Apr.29.2026) </b>
 <div align = "center">  
- <b>Large-scale datasets are available on the cloud drive. Update   Caltech102, CIFAR100, Fashion, MNIST_USPS, NUS_WIDE, nuswide_deep_2, ORL, STL10_fea</b> 
+ <b>Large-scale datasets are available on the cloud drive. Update DHA, Caltech5V, Reuters </b> 
 </div> 
 <br>
  
@@ -161,6 +165,17 @@ The image data includes various feature descriptors, such as Color Histogram (CH
 ### YoutubeFace_sel
 An image feature-based multi-view dataset, which can be referred to in: [FPMVS-CAG](FPMVS-CAG)
 
+### DHA
+DHA (Depth-included Human Action) is a multimodal dataset for human action recognition. The version used in our experiments contains 483 samples from 23 action categories with two views. The two views are represented by 110-dimensional depth features and 6,144-dimensional RGB visual features, respectively. The depth view mainly captures spatial structure, body contours, and pose variations, whereas the RGB view describes appearance, texture, and motion information, providing complementary descriptions of human actions across modalities.
+
+### Caltech5V
+Caltech5V is a multi-view image dataset derived from Caltech image data. The version used in our experiments contains 1,400 samples from 7 categories with five views. These views are represented by different visual descriptors, including 40-dimensional Wavelet Moments (WM), 254-dimensional CENTRIST, 1,984-dimensional Histogram of Oriented Gradients (HOG), 512-dimensional GIST, and 928-dimensional Local Binary Pattern (LBP) features. They characterize the same image from complementary perspectives, including texture, local structure, edges and shapes, global scene structure, and local texture patterns. (see Drive)
+
+### Reuters
+Reuters is a representative multilingual multi-view text dataset. The Reuters version used in our experiments contains 1,200 samples from 6 categories with five views, where each view is represented by a 2,000-dimensional text feature vector. The five views correspond to English, French, German, Italian, and Spanish documents. Although the language-specific views differ substantially in vocabulary space and linguistic expression, they convey the same underlying news semantics, making the dataset suitable for evaluating cross-view semantic consistency across heterogeneous language spaces. 
+
+### NUS-WIDE
+NUS-WIDE is a large-scale Web image dataset. We use a multi-view subset containing 2,000 samples from 31 categories with five views. The five views consist of 65-dimensional Color Histogram (CH), 226-dimensional Color Moments (CM), 145-dimensional Color Correlogram (CORR), 74-dimensional Edge Distribution Histogram (EDH), and 129-dimensional Wavelet Texture (WT) features. These descriptors characterize complementary visual properties, including color distribution, color statistics, spatial color correlations, edge structures, and texture information. (see Drive)
 
 
 ## Reference
